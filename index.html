@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            gap: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Simple Age Calculator</h1>
+    <input type="text" id="year" placeholder="When You Born...">
+    <span id="age">0</span>
+
+    <script>
+        const year = document.getElementById("year");
+        const age = document.getElementById("age");
+        
+        function calculate(){
+            let currentyear = new Date().getFullYear();
+            let currentage = currentyear - year.value;
+            age.textContent = currentage;
+        }
+
+        year.addEventListener('input', calculate);
+    </script>
+</body>
+</html>
